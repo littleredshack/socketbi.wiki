@@ -2,7 +2,7 @@
 
 SocketBI is a data access framework designed for use in a BI environment. It uses socket communication between client and server.
 
-Server controls access to data.
+In general: Server controls access to data.
 Client controls presentation
 
 ## Server
