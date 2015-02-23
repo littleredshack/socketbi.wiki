@@ -1,1 +1,22 @@
-Welcome to the socketbi wiki!
+# SocketBI
+
+SocketBI is a data access framework designed for use in a BI environment. It uses socket communication between client and server.
+
+Server controls access to data.
+Client controls presentation
+
+## Server
+The solution is designed around the server socket API which has been implemented using socket.io running on nodejs.
+
+Server can send alerts and updates to client asynchronously if the client has registered for them.
+
+## Client
+Data is fetched by making a call to the socketbi.js API.  Server receives the auth credentials and parameters and then gets the data and returns it on the socket.
+
+A socketbi.js client side library is provided. 
+
+A web client is implemented as part of this solution using the client side library. However, it is possible to use the API and the client side library to build any client.
+
+## Plugins
+TODO: A customer needs to be able to create datasource and visualisation plugins which can be dropped into the client and server.
+
