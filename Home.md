@@ -6,7 +6,9 @@ Server controls access to data.
 Client controls presentation
 
 ## Server
-The solution is designed around the server socket API which has been implemented using socket.io running on nodejs. The server simply listens for requests on the web socket. These requests can be a connection, an authentication message or a data request.
+The server simply listens for requests on the web socket. These requests can be a connection, an authentication message or a data request.
+
+The solution is designed around the server socket API which has been implemented using socket.io running on nodejs. 
 
 Server can send alerts and updates to client asynchronously if the client has registered for them.
 
