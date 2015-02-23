@@ -5,6 +5,19 @@ Data access framework designed for use in a BI environment that uses socket comm
 Server controls access to data
 Client controls presentation
 
+## Server
+This solution is designed around the server socket API.
+
+Once parameters and report are chosen then data is fetched by making a call to the socketbi.js API.  Server receives the auth credentials and parameters and then gets the data and returns it on the socket.
+
+Server can send alerts and updates to client asynchronously if the client has registered for them.
+
+## Plugins
+A customer needs to be able to create datasource and visualisation plugins which can be dropped into the client and server.
+
+A socketbi.js client side library is provided. 
+
+A web client is implemented as part of this solution. But it is possible to use the API and the client side library to build any client.
 
 ## Client Interface
 Principle: Stay on one browser page unless they right click and open in a new tab
@@ -25,14 +38,6 @@ Crosstab
 Highcharts
 Raw data
 Custom Javascript
-
-## Server
-Once parameters and report are chosen then data is fetched by making a call to the socketbi.js API.  That passes the auth credentials and parameters to the server which gets the data and returns it on the socket.
-
-Server can send alerts and updates to open reports
-
-## Plugins
-A customer needs to be able to create datasource and visualisation plugins which can be dropped into the client and server.
 
 ## Code Patterns and Principles
 SOCKETBI is the function that contains all the other functions (login,logout, etc)
