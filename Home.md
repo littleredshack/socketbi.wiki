@@ -2,11 +2,11 @@
 
 SocketBI is a data access framework designed for use in a BI environment. It uses socket communication between client and server.
 
-In general: Server controls access to data.
+Server controls access to data.
 Client controls presentation
 
 ## Server
-The solution is designed around the server socket API which has been implemented using socket.io running on nodejs.
+The solution is designed around the server socket API which has been implemented using socket.io running on nodejs. The server simply listens for requests on the web socket. These requests can be a connection, an authentication message or a data request.
 
 Server can send alerts and updates to client asynchronously if the client has registered for them.
 
