@@ -6,7 +6,7 @@ Server controls access to data
 Client controls presentation
 
 ## Server
-This solution is designed around the server socket API.
+Runs on nodejs. This solution is designed around the server socket API which has been implemented using socket.io.
 
 Server can send alerts and updates to client asynchronously if the client has registered for them.
 
