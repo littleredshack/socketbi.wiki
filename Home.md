@@ -6,7 +6,7 @@ Server controls access to data.
 Client controls presentation
 
 ## Server
-The server simply listens for requests on a secure web socket. These requests can be a connection, an authentication message or a data request.
+The server simply listens for requests on a (TODO: secure) web socket. These requests can be a connection, an authentication message or a data request.
 
 The solution is designed around the server socket API which has been implemented using socket.io running on nodejs. 
 
