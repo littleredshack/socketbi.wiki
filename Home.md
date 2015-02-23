@@ -10,7 +10,7 @@ The server simply listens for requests on a (TODO: secure) web socket. These req
 
 The solution is designed around the server socket API which has been implemented using socket.io running on nodejs. 
 
-Server can send alerts and updates to client asynchronously if the client has registered for them.
+TODO: Server can send alerts and updates to client asynchronously if the client has registered for them.
 
 ## Client
 Data is fetched by making a call to the socketbi.js API.  Server receives the auth credentials and parameters and then gets the data and returns it on the socket.
