@@ -19,17 +19,17 @@ Navigation i.e. navigation between parent and child reports and siblings. Report
 
 Also need to pick up context sensitive clicks from within charts so that the appropriate parameters can be passed on drill down
 
-## Server
-Once parameters and report are chosen then data is fetched by making a call to the socketbi.js API.  That passes the auth credentials and parameters to the server which gets the data and returns it on the socket.
-
-Server can send alerts and updates to open reports
-
-## Report Types
+### Report Types
 Table (as close to excel like as possible)
 Crosstab
 Highcharts
 Raw data
 Custom Javascript
+
+## Server
+Once parameters and report are chosen then data is fetched by making a call to the socketbi.js API.  That passes the auth credentials and parameters to the server which gets the data and returns it on the socket.
+
+Server can send alerts and updates to open reports
 
 ## Plugins
 A customer needs to be able to create datasource and visualisation plugins which can be dropped into the client and server.
