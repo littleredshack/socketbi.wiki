@@ -1,4 +1,4 @@
-SocketBI
+# SocketBI
 
 Data access framework designed for use in a BI environment that uses socket communication between client and server
 
@@ -6,10 +6,10 @@ Server controls access to data
 Client controls presentation
 
 
-### Client Interface
+## Client Interface
 Principle: Stay on one browser page unless they right click and open in a new tab
 
-Main Features:
+### Main Features:
 Hideable left hand folder and file hierarchy for navigation
 Options to place input control panels: second left, top, right, bottom, floating
 Can have multiple input control panels
@@ -19,23 +19,22 @@ Navigation i.e. navigation between parent and child reports and siblings. Report
 
 Also need to pick up context sensitive clicks from within charts so that the appropriate parameters can be passed on drill down
 
-Server
+## Server
 Once parameters and report are chosen then data is fetched by making a call to the socketbi.js API.  That passes the auth credentials and parameters to the server which gets the data and returns it on the socket.
 
 Server can send alerts and updates to open reports
 
-Report Types
+## Report Types
 Table (as close to excel like as possible)
 Crosstab
 Highcharts
 Raw data
 Custom Javascript
 
-Plugins
+## Plugins
 A customer needs to be able to create datasource and visualisation plugins which can be dropped into the client and server.
 
-
-Code Patterns and Principles
+## Code Patterns and Principles
 SOCKETBI is the function that contains all the other functions (login,logout, etc)
 
 Library is an api so it must return values/functions that can be used in client callbacks. For example, after login/logout the client application needs to know that the login/logout was successful. So not sure we can just use an event approach. But maybe we can.
