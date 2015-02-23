@@ -6,7 +6,7 @@ Server controls access to data
 Client controls presentation
 
 
-Client Interface
+### Client Interface
 Principle: Stay on one browser page unless they right click and open in a new tab
 
 Main Features:
