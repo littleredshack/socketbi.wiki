@@ -13,11 +13,11 @@ Server can send alerts and updates to client asynchronously if the client has re
 ## Client Interface
 A socketbi.js client side library is provided. 
 
-A web client is implemented as part of this solution. But it is possible to use the API and the client side library to build any client.
+A web client is implemented as part of this solution using the client side library. However, it is possible to use the API and the client side library to build any client.
 
-Once parameters and report are chosen then data is fetched by making a call to the socketbi.js API.  Server receives the auth credentials and parameters and then gets the data and returns it on the socket.
+Data is fetched by making a call to the socketbi.js API.  Server receives the auth credentials and parameters and then gets the data and returns it on the socket.
 
-Principle: Stay on one browser page unless they right click and open in a new tab
+UI Principle: Stay on one browser page unless they right click and open in a new tab
 
 ### Main Features:
 Hideable left hand folder and file hierarchy for navigation
