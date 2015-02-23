@@ -13,7 +13,7 @@ Server can send alerts and updates to client asynchronously if the client has re
 ## Client
 Data is fetched by making a call to the socketbi.js API.  Server receives the auth credentials and parameters and then gets the data and returns it on the socket.
 
-A socketbi.js client side library is provided. 
+A socketbi.js client side library is provided. This client side library is intended to make it easier to communicate with the server i.e. connect to the server, authenticate, get a list of datasources and request data.
 
 A web client is implemented as part of this solution using the client side library. However, it is possible to use the API and the client side library to build any client.
 
